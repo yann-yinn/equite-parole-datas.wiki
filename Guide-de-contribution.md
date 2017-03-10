@@ -1,3 +1,7 @@
+# BRANCHES
+
+la branche **master** est réservée à la production; il faut faire les pull requests sur la branche **dev**
+
 # FORMAT DES JSON
 
 Tous les JSON doivent être formatés de la même manière pour qu'ils soient consommable facilement. Voici les clefs à obligatoires et le nom à respecter pour ces clefs.
