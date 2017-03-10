@@ -10,9 +10,9 @@ Tout étant automatisé, on pourra afficher sur https://twitter.com/equiteparole
 
 ## Création de consommables depuis "src" vers "dist"
 
-L'objectif du projet est de compiler le contenu du dossier "**src**" (qui sont les sources récupérées sur le site du CSA) en une suite de fichers facilement **consommables** par les développeurs (en JSON) et les journalistes / blogueuses et blogueurs / particuliers ( fichiers CSV ). Ces fichiers consommables se retrouveront dans le fichier "**dist**"
+L'objectif du projet est de compiler le contenu du dossier "**src**" (qui sont les sources récupérées sur le site du CSA) en une suite de fichers facilement **consommables** par les développeurs (en JSON) et les particuliers ( fichiers CSV ). Ces fichiers consommables se retrouveront dans le fichier "**dist**"
 
-Le fichier ./build.sh à la racine à pour objectif de lancer les différents "processeurs / builder" charger de compiler le contenu du dossier "**src**" en un consommable dans le fichier "**dist**"
+Le fichier ./build.sh à la racine à pour objectif de lancer les différents "processeurs / builder" charger de compiler le contenu du dossier "**src**" en consommables dans le fichier "**dist**"
 
 ## Format du fichier DIST
 
