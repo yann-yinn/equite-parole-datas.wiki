@@ -40,13 +40,6 @@ La structure doit être la suivante, avec des "namespaces" pour savoir si le fic
 ```
 Le premier étage de dossier doit correspondre à la période de relevé concernées "2017-02-01--2017-02-26"
 
-
-
-
-# BRANCHES & PULL REQUESTS
-
-Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
-
 # FORMAT DES JSON
 
 Tous les JSON doivent être formatés de la même manière pour qu'ils soient consommable facilement. Voici les clefs à obligatoires et le nom à respecter pour ces clefs.
@@ -80,3 +73,7 @@ Tous les JSON doivent être formatés de la même manière pour qu'ils soient co
     }
   }
 ```
+
+# BRANCHES & PULL REQUESTS
+
+Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
