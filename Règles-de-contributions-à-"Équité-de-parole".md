@@ -48,14 +48,14 @@ Le premier étage de dossier doit correspondre à la période de relevé concern
 
 # FORMAT DES JSON
 
-Tous les JSON doivent être formatés de la même manière pour qu'ils soient consommable facilement. Voici les clefs à obligatoires et le nom à respecter pour ces clefs.
+Tous les JSON doivent être formatés de la même manière pour qu'ils soient consommables facilement pour la création de graphiques. Voici les clefs à obligatoires, le nom à respecter et valeur pour ces clefs
 
 ```json
   {
     "total_temps_de_parole": {
-      "secondes": 1209,
-      "pourcentage": "0%",
-      "temps": "0h 20min 09s"
+      "secondes": 1209, // pour faciliter les graphiques avec une unité directement consommable
+      "pourcentage": "0%", // pour pouvoir afficher directement le pourcentage sans traitement supplémentaire
+      "temps": "0h 20min 09s" // pour pouvoir afficher directement le temps sans traitement sup.
     },
     "candidat": {
       "secondes": 0,
