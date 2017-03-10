@@ -1,6 +1,6 @@
-# BRANCHES
+# BRANCHES & PULL REQUESTS
 
-la branche **master** est réservée à la production; il faut faire les pull requests sur la branche **dev**
+Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
 
 # FORMAT DES JSON
 
