@@ -36,11 +36,12 @@ La structure doit être la suivante, avec des "namespaces" pour savoir si le fic
 
 ```
 - 2017-02-01--2017-02-26 ( on classe tout par période de relevés)
--- chaines-generalistes.json ( les totaux généraux des temps de paroles pour les chaines généralistes)
--- chaines-generalistes-candidats-chaines.json (total passé par chaine par candidat, classé par candidat au premier niveau)
--- chaines-generalistes-chaines-candidats.json (total passé par chaine par candidat, classé par chaine )
--- tous-les-medias.json : les totaux, tous médias confondus (toutes télés + radios)
--- tous-les-medias-xxxx.json (
+--v1 (la version de l'api, pour la rétro-compatibilité si on fait de nouvelles version)
+--- chaines-generalistes.json ( les totaux généraux des temps de paroles pour les chaines généralistes)
+--- chaines-generalistes-candidats-chaines.json (total passé par chaine par candidat, classé par candidat au premier niveau)
+--- chaines-generalistes-chaines-candidats.json (total passé par chaine par candidat, classé par chaine )
+--- tous-les-medias.json : les totaux, tous médias confondus (toutes télés + radios)
+--- tous-les-medias-xxxx.json (
 
 ```
 Le premier étage de dossier doit correspondre à la période de relevé concernées "2017-02-01--2017-02-26"
