@@ -1,6 +1,12 @@
-# OBJECTIF CLEF DU SITE
+# OBJECTIFS CLEFS DU PROJET
 
-Le site a pour objectif principal de rendre très facile à consommer par les développeurs et les journalistes / particuliers la multitudes de fichiers difficilement exploitables mis à disposition [Par le CSA ICI](http://www.csa.fr/Television/Le-suivi-des-programmes/Le-pluralisme-politique-et-les-campagnes-electorales/L-election-presidentielle-2017/Les-temps-de-parole-et-d-antenne). Ils seront rendus publics sur https://equite-parole.github.io/
+## mise à disposition de consommables
+
+Le site a pour objectif clef de rendre très facile à consommer par les développeurs et les journalistes / particuliers la multitudes de fichiers difficilement exploitables mis à disposition [Par le CSA ICI](http://www.csa.fr/Television/Le-suivi-des-programmes/Le-pluralisme-politique-et-les-campagnes-electorales/L-election-presidentielle-2017/Les-temps-de-parole-et-d-antenne). Ils seront rendus publics sur https://equite-parole.github.io/
+
+## Génération automatique de données et de graphiques
+
+Tout étant automatisé, l'idée est aussi d'épargner aux autres le travail manuel pour traiter les données du CSA, et d'afficher sur https://twitter.com/equiteparole pendant tout le mois de mars et jusqu'aux élections des graphiques à jour.
 
 ## Création de consommables depuis "src" vers "dist"
 
@@ -17,6 +23,25 @@ Le fichier "DIST" doit contenir deux dossiers, **qui pourront être copiés-coll
 -- api ( les jsons)
 -- csv (pas encore existant)
 ```
+
+## structure du dossier api
+
+Le dossier api sert les fichiers json statiques depuis https://equite-parole.github.io/api
+La structure doit être la suivante, avec des "namespaces" pour savoir si le fichier concerne les chaines généralistes, la radio ou bien tous les medias:
+
+```
+- 2017-02-01--2017-02-26 ( on classe tout par période de relevés)
+-- chaines-generalistes.json ( les totaux généraux des temps de paroles pour les chaines généralistes)
+-- chaines-generalistes-par-chaines.json ( le total de temps de parole par chaine pour chaque candidats sur les chaines généralites )
+-- chaines-generalistes-xxxx (etc ... : d'autres syntheses selon d'autres critères si besoin)
+-- tous-les-medias.json : les totaux, tous médias confondus (toutes télés + radios)
+-- tous-les-medias-xxxx.json (
+
+```
+Le premier étage de dossier doit correspondre à la période de relevé concernées "2017-02-01--2017-02-26"
+
+
+
 
 # BRANCHES & PULL REQUESTS
 
