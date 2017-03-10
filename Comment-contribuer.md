@@ -1,6 +1,8 @@
 # OBJECTIF CLEF DU SITE
 
-## Création de consommable depuis "src" vers "dist"
+Le site a pour objectif principal de rendre très facile à consommer par les développeurs et les journalistes / particuliers la multitudes de fichiers difficilement exploitables mis à disposition par le CSA ici : http://www.csa.fr/Television/Le-suivi-des-programmes/Le-pluralisme-politique-et-les-campagnes-electorales/L-election-presidentielle-2017/Les-temps-de-parole-et-d-antenne
+
+## Création de consommables depuis "src" vers "dist"
 
 L'objectif du projet est de compiler le contenu du dossier "**src**" (qui sont les sources récupérées sur le site du CSA) en une suite de fichers facilement **consommables** par les développeurs (en JSON) et les journalistes / blogueuses et blogueurs / particuliers ( fichiers CSV ). Ces fichiers consommables se retrouveront dans le fichier "**dist**"
 
