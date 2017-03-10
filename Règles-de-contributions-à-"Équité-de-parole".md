@@ -6,7 +6,7 @@ Le site a pour objectif clef de rendre très facile à consommer par les dévelo
 
 ## Génération automatique de données et de graphiques
 
-Tout étant automatisé, l'idée est aussi d'épargner aux autres le travail manuel pour traiter les données du CSA, et d'afficher sur https://twitter.com/equiteparole pendant tout le mois de mars et jusqu'aux élections des graphiques à jour.
+Tout étant automatisé, on pourra afficher sur https://twitter.com/equiteparole pendant tout le mois de mars et jusqu'aux élections des graphiques à jour classés par période
 
 ## Création de consommables depuis "src" vers "dist"
 
