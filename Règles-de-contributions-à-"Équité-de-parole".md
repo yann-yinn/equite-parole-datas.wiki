@@ -32,8 +32,8 @@ La structure doit être la suivante, avec des "namespaces" pour savoir si le fic
 ```
 - 2017-02-01--2017-02-26 ( on classe tout par période de relevés)
 -- chaines-generalistes.json ( les totaux généraux des temps de paroles pour les chaines généralistes)
--- chaines-generalistes-par-chaines.json ( le total de temps de parole par chaine pour chaque candidats sur les chaines généralites )
--- chaines-generalistes-xxxx (etc ... : d'autres syntheses selon d'autres critères si besoin)
+-- chaines-generalistes-candidats-chaines.json (total passé par chaine par candidat, classé par candidat au premier niveau)
+-- chaines-generalistes-chaines-candidats.json (total passé par chaine par candidat, classé par chaine )
 -- tous-les-medias.json : les totaux, tous médias confondus (toutes télés + radios)
 -- tous-les-medias-xxxx.json (
 
