@@ -74,9 +74,22 @@ Tous les JSON doivent être formatés de la même manière pour qu'ils soient co
   }
 ```
 
-# BRANCHES & PULL REQUESTS
+# BRANCHES & PULL REQUESTS : à la git flow
 
-Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
+Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservé à la production )
+Des branches de features peuvent etre fait si cela est plus pertinent.
+
+Git flow résumé par https://www.grafikart.fr/formations/git/git-flow
+> Principes de base
+> Le principe de base de fonctionnement est d'avoir 2 branches principales
+
+> master, est la branche qui sera reliée à la mise en production de votre application.
+> develop, est une branche sur laquelle tous les développeurs vont travailler.
+> Mais si tout le monde commence à travailler sur la même branche, l'historique peut rapidement devenir fouilli et les modifications risquent de se court-circuiter. Ainsi on a second niveau de branche :
+
+> Les branches feature/XXXX permettent de commencer à travailler sur une nouvelle fonctionnalité. On crée une nouvelle branche à partir de la branche develop, on fait nos commits dessus et quand on finit on fusionne sur la branche develop.
+> Les branches release/XXXX permettent de faire la liaison entre la branche develop et la branche. En général cette branche contiendra des commits pour préparer une nouvelle release (on va changer le numéro de version dans le fichier readme par exemple).
+> Les branches hotfix/XXXX permettent de publier rapidement une correction depuis la branche master. Une fois la correction validée nos modifications seront fusionnées sur la branche master et develop.
 
 #ROADMAP
 
