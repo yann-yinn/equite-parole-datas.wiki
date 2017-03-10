@@ -77,3 +77,7 @@ Tous les JSON doivent être formatés de la même manière pour qu'ils soient co
 # BRANCHES & PULL REQUESTS
 
 Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
+
+#ROADMAP
+
+La roadmap et objectifs du site sont consultables ici : https://github.com/equite-parole/equite-parole.github.io/projects
