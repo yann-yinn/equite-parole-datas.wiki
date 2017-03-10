@@ -80,4 +80,4 @@ Les dev et les pull requests doivent être faites sur la branche **dev** ( la **
 
 #ROADMAP
 
-La roadmap et objectifs du site sont consultables ici : https://github.com/equite-parole/equite-parole.github.io/projects
+La roadmap et objectifs du site sont consultables ici : https://github.com/equite-parole/equite-parole.github.io/projects/1
