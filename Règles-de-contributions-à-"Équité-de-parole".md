@@ -1,6 +1,6 @@
 # OBJECTIF CLEF DU SITE
 
-Le site a pour objectif principal de rendre très facile à consommer par les développeurs et les journalistes / particuliers la multitudes de fichiers difficilement exploitables mis à disposition [Par le CSA ICI (http://www.csa.fr/Television/Le-suivi-des-programmes/Le-pluralisme-politique-et-les-campagnes-electorales/L-election-presidentielle-2017/Les-temps-de-parole-et-d-antenne). Ils seront rendus publics sur https://equite-parole.github.io/
+Le site a pour objectif principal de rendre très facile à consommer par les développeurs et les journalistes / particuliers la multitudes de fichiers difficilement exploitables mis à disposition [Par le CSA ICI](http://www.csa.fr/Television/Le-suivi-des-programmes/Le-pluralisme-politique-et-les-campagnes-electorales/L-election-presidentielle-2017/Les-temps-de-parole-et-d-antenne). Ils seront rendus publics sur https://equite-parole.github.io/
 
 ## Création de consommables depuis "src" vers "dist"
 
