@@ -1,3 +1,7 @@
+# OBJECTIF
+
+L'objectif du projet est de compiler le contenu du dossier "**src**" (qui sont les sources récupérées sur le site du CSA) en une suite de fichers facilement consommables par les développeurs (en JSON) et les journalistes / blogueuses et blogueurs / particuliers ( fichiers CSV )
+
 # BRANCHES & PULL REQUESTS
 
 Les dev et les pull requests doivent être faites sur la branche **dev** ( la **master** étant réservée à la production )
