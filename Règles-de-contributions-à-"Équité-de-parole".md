@@ -50,12 +50,27 @@ Le premier étage de dossier doit correspondre à la période de relevé concern
 
 Tous les JSON doivent être formatés de la même manière pour qu'ils soient consommables facilement pour la création de graphiques. Voici les clefs à obligatoires, le nom à respecter et valeur pour ces clefs
 
+On s'inspire de la rfc suivante : http://jsonapi.org/
+
+```json
+{
+  /* Contient notre collection de données */
+  "data":[], 
+  /* Meta ajout des informations pour décrire les données, affichables par un grapique*/
+  "meta": {
+    "title": "Temps d'antenne sur les chaînes généralistes du 1er Février 2017 au 26 Février 2017",
+    "subtitle": "TF1, France 2, France 3, Canal +, France 5, M6, C8, France 4, France Ô, RMC Découverte", /*Ex : */
+  },
+}
+```
+La clef data est elle-même un array d'objet formaté comme suit : 
+
 ```json
   {
     "total_temps_de_parole": {
-      "secondes": 1209, // pour faciliter les graphiques avec une unité directement consommable
-      "pourcentage": "0%", // pour pouvoir afficher directement le pourcentage sans traitement supplémentaire
-      "temps": "0h 20min 09s" // pour pouvoir afficher directement le temps sans traitement sup.
+      "secondes": 1209, /* pour faciliter les graphiques avec une unité directement consommable */
+      "pourcentage": "0%", /* pour pouvoir afficher directement le pourcentage sans traitement supplémentaire */
+      "temps": "0h 20min 09s" /* pour pouvoir afficher directement le temps sans traitement sup.*/
     },
     "candidat": {
       "secondes": 0,
