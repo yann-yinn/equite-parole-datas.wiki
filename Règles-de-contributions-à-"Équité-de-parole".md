@@ -20,13 +20,13 @@ Le fichier "DIST" doit contenir deux dossiers, **qui pourront être copiés-coll
 
 ```
 - dist
--- api ( les jsons)
+-- api ( les jsons et csv)
 ---v1
 ---- 2017-01-02--2017-26-02.json
 ----- chaines-generalistes.json
+----- chaines-generalistes.csv
 ----- ...
 ---v2
--- csv (pas encore existant)
 ```
 
 ## structure du dossier api
